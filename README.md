@@ -1,43 +1,77 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6E40C9&height=200&section=header&text=Priyabrata%20Purohit&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Forward%20Deployed%20Engineer%20%C2%B7%20Bangalore&descAlignY=70&descSize=18" alt="Priyabrata Purohit, AI Engineer and Forward Deployed Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:6E40C9,100:D97757&height=220&section=header&text=Priyabrata%20Purohit&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Forward%20Deployed%20Engineer%20%C2%B7%20Bangalore&descAlignY=58&descSize=18" alt="Priyabrata Purohit, AI Engineer and Forward Deployed Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=0E75B6&center=true&vCenter=true&width=600&lines=Building+RAG+systems+that+actually+ship;LLM+agents+%C2%B7+DSPy+%C2%B7+Azure+AI+Foundry;AI+Engineer+%2F+Forward+Deployed+Engineer+%40+Adobe;I+love+building+agents+%F0%9F%A4%96;Open+to+Applied+AI+%2F+Agentic+AI+roles" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=6E40C9&center=true&vCenter=true&width=700&lines=I+build+AI+agents+that+ship+to+production+%F0%9F%A4%96;Multi-agent+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+Evals+that+gate+releases;AI+Engineer+%2F+FDE+%40+Adobe+%C2%B7+9%2B+years+in+data+%26+AI;Open+to+Applied+AI+%2F+Agentic+AI+roles" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=purohit08&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/purohit08?label=Followers&style=flat" alt="Followers" />
-  <img src="https://img.shields.io/badge/Open%20to-Applied%20AI%20%7C%20Agentic%20AI%20roles-brightgreen?style=flat" alt="Open to new opportunities" />
+  <img src="https://komarev.com/ghpvc/?username=purohit08&label=Profile%20views&color=6E40C9&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/purohit08?label=Followers&style=for-the-badge&color=0e75b6" alt="Followers" />
+  <img src="https://img.shields.io/badge/Open%20to-Applied%20AI%20%7C%20Agentic%20AI-2EA44F?style=for-the-badge" alt="Open to Applied AI and Agentic AI roles" />
 </p>
 
 > Hey, I'm **Priyabrata Purohit** 👋 I was born in Bangalore, and that's where I'm based today.
+> I design and ship **enterprise AI agents end to end**: multi-agent orchestration, MCP servers, multi-source RAG, and the evals that decide whether they go live.
 
-- 🏢 AI Engineer / Forward Deployed Engineer @ **Adobe** (DIVE Analytics CoE), on the Agentic & Applied AI team
+- 🏢 **AI Engineer / Forward Deployed Engineer @ Adobe** (DIVE Analytics CoE), on the Agentic & Applied AI team
 - ⏳ **9+ years** across Adobe, FactSet and Cognizant, including **4 years building production AI**
-- 🔭 Side project: **enterprise-rag-service**, taking a local RAG prototype to a multi-model Azure service with Langfuse tracing
-- ❤️ I love building agents: tools, memory, planning and evals (promptfoo, RAGAS), from first prototype to deployment
+- ❤️ I love building agents: tools, memory, planning and evals (promptfoo, RAGAS)
 - 📫 Looking for **Applied AI Engineer** and **Agentic AI** roles
 
 ---
 
 ### 🏆 Highlights
-- 🤖 **8 enterprise AI agents in production**, all behind rubric-based quality gates, including one in daily use across Slack and SharePoint
-- 🔗 **Unified RAG + MCP:** one Azure AI Search index over Databricks tables, wiki, PDFs and PowerPoints, with each source served as its own MCP server
-- 🥇 **Two-time Adobe Innovation Award** winner
-- 🎤 **INFORMS 2025, Singapore:** presented and published *"Leveraging Generative AI for Automated Dashboard Design and Insights Generation"*
-- 📈 Widened data access by **30%** at Adobe; made data feeds **15%** faster and analysis **30%** faster at FactSet
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h2>8</h2>AI agents in production behind rubric-based quality gates</td>
+    <td align="center" width="25%"><h2>2×</h2>Adobe Innovation Award winner</td>
+    <td align="center" width="25%"><h2>INFORMS '25</h2>Presenter &amp; publication, Singapore</td>
+    <td align="center" width="25%"><h2>30%</h2>wider data access at Adobe</td>
+  </tr>
+</table>
+
+- 🤖 An enterprise agent on **Azure AI Foundry** that people use **every day** across Slack and SharePoint
+- 🔗 **Unified RAG + MCP:** one Azure AI Search index over Databricks tables, wiki, PDFs and PowerPoints, each source served as its own MCP server
+- 🎤 Paper: *"Leveraging Generative AI for Automated Dashboard Design and Insights Generation"* (INFORMS 2025)
+- 📈 At FactSet: data feeds **15% faster**, analysis **30% faster**
+
+### 🧩 How I build agents
+
+```mermaid
+flowchart LR
+    U["👤 User<br/>Slack · SharePoint"] --> O["🧭 Orchestrator<br/>agent-to-agent routing"]
+    O --> A1["🤖 Domain agent"]
+    O --> A2["🤖 Domain agent"]
+    A1 --> M["🔌 MCP servers"]
+    A2 --> M
+    M --> S[("🔎 Azure AI Search<br/>Databricks · wiki · PDFs · PPTs")]
+    A1 -. traces .-> L["📊 Langfuse"]
+    A2 -. traces .-> L
+    L --> E{"🧪 Rubric evals<br/>LLM-as-a-judge"}
+    E -- pass --> R["🚀 Release"]
+    E -- fail --> F["🔁 Fix & retest"]
+```
 
 ### 🛤️ My journey
 
+```mermaid
+timeline
+    2014 : VIT Vellore : B.Tech in ECE
+    2016 : Northeastern University, Boston : MS in Engineering Management
+         : EnerNOC (now Enel X), Boston : IT Applications Co-op
+    2017 : A year in the US : Boston, Houston and Detroit : BI for an EdTech startup
+    2018 : Cognizant, Hyderabad : Google Maps account
+    2020 : FactSet, Hyderabad : Product Specialist
+    2022 : Adobe, Bangalore : AI Engineer / FDE
+    2026 : Johns Hopkins University : Certificate in Agentic AI
 ```
-VIT Vellore ──▶ Northeastern, Boston ──▶ EnerNOC, Boston ──▶ EdTech startup ──▶
-ECE · 2014      MS EM · 2016             IT Co-op · 2016     BI · 2017
 
-──▶ Cognizant, Hyderabad  ──▶ FactSet, Hyderabad      ──▶ Adobe, Bangalore     ──▶ Johns Hopkins
-    Google Maps · 2018–20     Product Spec. · 2020–22     AI Eng / FDE · 2022–     Agentic AI · 2026
-```
+<details>
+<summary><b>📖 Read the full story</b></summary>
+<br/>
 
 - 🎓 **VIT Vellore, B.Tech in ECE (2014).** I started programming and DSA here. Electronics never really clicked for me, but code did. Engineering Management sounded fascinating, so I applied to several programs and was admitted to **Syracuse University's MEM with a 30% tuition grant**, **UT Dallas's MS in Information Technology & Management** and **Northeastern**. I picked Northeastern.
 - ✈️ **Northeastern University, Boston, MS in Engineering Management, Information Systems (2016).** I took my electives in Information Systems and found my thing:
@@ -73,86 +107,79 @@ ECE · 2014      MS EM · 2016             IT Co-op · 2016     BI · 2017
   - **Evals** with **promptfoo** and **RAGAS**, **LLM-as-a-judge** and **human-in-the-loop (HITL)** workflows
   - Building with **Claude Code**
 
-### 🧠 About me
-- I design and ship **enterprise AI agents end to end**: multi-source RAG, MCP servers, multi-agent orchestration, full-stack apps and CI/CD
-- I care about **evals that gate releases**, tracing and reliability as much as the model itself
-- I work across **Python, LLM APIs, vector databases and cloud AI platforms**
-- 💬 Ask me about: MCP, RAG architecture, multi-agent systems, evals and LLM-as-a-judge, DSPy, SQL and dimensional modeling
+</details>
 
 ### 🛠️ Tech stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,react,fastapi,docker,azure,githubactions,postgres,redis,git,github,vscode&perline=12" alt="Core tech icons" />
+</p>
+
 **🤖 AI & agents**<br/>
 <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/DSPy-6E40C9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Multi--Agent%20%C2%B7%20ReAct%20%C2%B7%20HITL-6E40C9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/Azure%20AI%20Search-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 <img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/DSPy-6E40C9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Multi--Agent%20%C2%B7%20ReAct%20%C2%B7%20HITL-6E40C9?style=for-the-badge" />
 
 **🧪 Evals & observability**<br/>
 <img src="https://img.shields.io/badge/promptfoo-E5484D?style=for-the-badge" />
 <img src="https://img.shields.io/badge/RAGAS-4B32C3?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DeepEval-5A2D82?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Langfuse-000000?style=for-the-badge" />
 <img src="https://img.shields.io/badge/LLM--as--a--Judge-6E40C9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DeepEval-5A2D82?style=for-the-badge" />
 
-**🗄️ Vector & data stores**<br/>
+**⚙️ Backend, data stores & tools**<br/>
+<img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" />
 <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-
-**⚙️ Backend & tools**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Uvicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 <img src="https://img.shields.io/badge/Azure%20Functions-0062AD?style=for-the-badge&logo=azurefunctions&logoColor=white" />
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 
 **📊 Data & BI**<br/>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 <img src="https://img.shields.io/badge/ETL%20%26%20Dimensional%20Modeling-555555?style=for-the-badge" />
+<img src="https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
 <img src="https://img.shields.io/badge/NetSuite-1F4E79?style=for-the-badge&logo=oracle&logoColor=white" />
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
 
 ### 🚀 Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**enterprise-rag-service**](https://github.com/purohit08/enterprise-rag-service) | Framework-free local RAG over company AI-initiative PDFs, evolving into a multi-model LangChain/Azure service with Langfuse tracing | FastAPI · Streamlit · Chroma · HF · Azure |
-| [**RAG-DSPy-Pipeline**](https://github.com/purohit08/RAG-DSPy-Pipeline) | RAG pipeline with chunking strategies and DSPy-optimized prompting | Python · DSPy |
-| [**resume-extractor**](https://github.com/purohit08/resume-extractor) | LLM-powered parser that pulls skills, companies, experience and LinkedIn URLs out of PDF resumes | Python · Claude API |
-| [**claude-scraper**](https://github.com/purohit08/claude-scraper) | Scrape any URL, then summarize it, chat with it or extract structured data | Python · Claude API |
-| [**Personal-Agent**](https://github.com/purohit08/Personal-Agent) | Personal AI agent project | Python |
-| [**email-sentiment-analyzer**](https://github.com/purohit08/email-sentiment-analyzer) | Sentiment analysis for emails | Python |
-| [**forecasting**](https://github.com/purohit08/forecasting) | Time-series forecasting experiments | Python |
-| [**statistics-and-AB-testing**](https://github.com/purohit08/statistics-and-AB-testing) | Statistics and A/B testing in Python | Python |
+<p align="center">
+  <a href="https://github.com/purohit08/enterprise-rag-service"><img src="https://github-readme-stats.vercel.app/api/pin/?username=purohit08&repo=enterprise-rag-service&theme=tokyonight&hide_border=true" alt="enterprise-rag-service" /></a>
+  <a href="https://github.com/purohit08/RAG-DSPy-Pipeline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=purohit08&repo=RAG-DSPy-Pipeline&theme=tokyonight&hide_border=true" alt="RAG-DSPy-Pipeline" /></a>
+  <a href="https://github.com/purohit08/resume-extractor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=purohit08&repo=resume-extractor&theme=tokyonight&hide_border=true" alt="resume-extractor" /></a>
+  <a href="https://github.com/purohit08/claude-scraper"><img src="https://github-readme-stats.vercel.app/api/pin/?username=purohit08&repo=claude-scraper&theme=tokyonight&hide_border=true" alt="claude-scraper" /></a>
+</p>
 
-<p align="center"><a href="https://github.com/purohit08?tab=repositories">→ all projects</a></p>
+<details>
+<summary><b>More projects</b></summary>
+<br/>
 
-### 🧩 Practice & credentials
-- 🧮 [**hackerrank-sql**](https://github.com/purohit08/hackerrank-sql): my HackerRank SQL solutions, organized by subdomain
-- 💻 [**neetcode-submissions**](https://github.com/purohit08/neetcode-submissions): my NeetCode.io problem submissions
-- 🏅 [**certifications-and-awards**](https://github.com/purohit08/certifications-and-awards): certificates and awards from the last 10 years
-- 📄 [**Live resume**](https://purohit08.github.io/resume/)
+| Project | What it does |
+|---|---|
+| [**Personal-Agent**](https://github.com/purohit08/Personal-Agent) | Personal AI agent project |
+| [**email-sentiment-analyzer**](https://github.com/purohit08/email-sentiment-analyzer) | Sentiment analysis for emails |
+| [**forecasting**](https://github.com/purohit08/forecasting) | Time-series forecasting experiments |
+| [**statistics-and-AB-testing**](https://github.com/purohit08/statistics-and-AB-testing) | Statistics and A/B testing in Python |
+| [**hackerrank-sql**](https://github.com/purohit08/hackerrank-sql) | My HackerRank SQL solutions, organized by subdomain |
+| [**neetcode-submissions**](https://github.com/purohit08/neetcode-submissions) | My NeetCode.io problem submissions |
+| [**certifications-and-awards**](https://github.com/purohit08/certifications-and-awards) | Certificates and awards from the last 10 years |
+
+</details>
 
 ### 📊 GitHub stats
 <p align="center">
@@ -173,10 +200,10 @@ ECE · 2014      MS EM · 2016             IT Co-op · 2016     BI · 2017
 </p>
 
 ### 🤝 Connect
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/priyabratapurohit08"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://purohit08.github.io/resume/"><img src="https://img.shields.io/badge/Resume-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://purohit08.github.io/resume/"><img src="https://img.shields.io/badge/Resume-6E40C9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://github.com/purohit08"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,100:0e75b6&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,50:6E40C9,100:0e75b6&height=110&section=footer" width="100%" />
