@@ -14,54 +14,70 @@
 
 > Hey, I'm **Priyabrata Purohit** 👋 I was born in Bangalore, and that's where I'm based today.
 
-- 🔭 Building **enterprise-rag-service**, taking a local RAG prototype to a multi-model Azure service with Langfuse tracing
-- 🧪 Experimenting with **DSPy** to tune RAG prompts automatically
-- 🏢 AI Engineer / Forward Deployed Engineer @ **Adobe** (DIVE Analytics CoE)
+- 🏢 AI Engineer / Forward Deployed Engineer @ **Adobe** (DIVE Analytics CoE), on the Agentic & Applied AI team
+- ⏳ **9+ years** across Adobe, FactSet and Cognizant, including **4 years building production AI**
+- 🔭 Side project: **enterprise-rag-service**, taking a local RAG prototype to a multi-model Azure service with Langfuse tracing
 - ❤️ I love building agents: tools, memory, planning and evals (promptfoo, RAGAS), from first prototype to deployment
 - 📫 Looking for **Applied AI Engineer** and **Agentic AI** roles
 
 ---
 
+### 🏆 Highlights
+- 🤖 **8 enterprise AI agents in production**, all behind rubric-based quality gates, including one in daily use across Slack and SharePoint
+- 🔗 **Unified RAG + MCP:** one Azure AI Search index over Databricks tables, wiki, PDFs and PowerPoints, with each source served as its own MCP server
+- 🥇 **Two-time Adobe Innovation Award** winner
+- 🎤 **INFORMS 2025, Singapore:** presented and published *"Leveraging Generative AI for Automated Dashboard Design and Insights Generation"*
+- 📈 Widened data access by **30%** at Adobe; made data feeds **15%** faster and analysis **30%** faster at FactSet
+
 ### 🛤️ My journey
 
 ```
-VIT Vellore ──▶ Northeastern, Boston ──▶ EnerNOC, Boston ──▶ Cognizant, Hyderabad ──▶
-ECE             MS Eng. Mgmt             IT Co-op            Google Maps
+VIT Vellore ──▶ Northeastern, Boston ──▶ EnerNOC, Boston ──▶ EdTech startup ──▶
+ECE · 2014      MS EM · 2016             IT Co-op · 2016     BI · 2017
 
-──▶ FactSet, Hyderabad ──▶ Adobe, Bangalore ──▶ Johns Hopkins
-    Product Specialist     AI Eng / FDE         Agentic AI
+──▶ Cognizant, Hyderabad  ──▶ FactSet, Hyderabad      ──▶ Adobe, Bangalore     ──▶ Johns Hopkins
+    Google Maps · 2018–20     Product Spec. · 2020–22     AI Eng / FDE · 2022–     Agentic AI · 2026
 ```
 
-- 🎓 **VIT Vellore, B.Tech in ECE.** I started programming and DSA here. Electronics never really clicked for me, but code did.
-- ✈️ **Northeastern University, Boston, MS in Engineering Management.** I took my electives in Information Systems and found my thing:
+- 🎓 **VIT Vellore, B.Tech in ECE (2014).** I started programming and DSA here. Electronics never really clicked for me, but code did. Engineering Management sounded fascinating, so I applied to several programs and was admitted to **Syracuse University's MEM with a 30% tuition grant**, **UT Dallas's MS in Information Technology & Management** and **Northeastern**. I picked Northeastern.
+- ✈️ **Northeastern University, Boston, MS in Engineering Management, Information Systems (2016).** I took my electives in Information Systems and found my thing:
   - **Object-Oriented Design** in Java (though Python is still my favorite 🐍)
   - **Database Management Systems:** SQL and ER diagrams
   - **Data Warehousing & BI:** data and dimensional modeling, ETL pipelines, Power BI dashboards
-- 💼 **EnerNOC, Boston (HQ), IT Applications Co-op.** My first job, and where theory met production data:
+- 💼 **EnerNOC (now Enel X), Boston (HQ), IT Applications Co-op (Jan–Jun 2016).** EnerNOC was acquired in 2017 by Enel, a Fortune Global 500 energy company, and became Enel X. My first job, and where theory met production data:
   - Wrote **SQL** and built **ETL** pipelines in **SSIS**
-  - Built **NetSuite** reports for business teams
+  - Deployed SSIS packages to MS SQL Server
+  - Built **NetSuite** reports on payments, purchase orders, invoices and customer data
   - Used **Excel** for analysis
-- 🇮🇳 **2017, the hardest year.** I interviewed with Amazon for a Data Analyst role and with US startups like CrunchTime and Mira Advisory. In the end, uncertainty in the US meant leaving the career I'd started there and moving back to India to rebuild from scratch. It was a tough restart, and it taught me more than any course.
-- 🗺️ **Cognizant (CTS), Hyderabad, Google Maps project.**
-  - Wrote **SQL** for reporting
+- 🇺🇸 **2017, the hardest year.** I spent the year in the US: about 10 months in Boston, a month in Houston, Texas, and a month in Detroit, Michigan. I did remote BI work for a stealth EdTech startup at the Cambridge Innovation Center, building a database of Boston-area university programs for student–employer matching and reporting directly to the CEO. I also interviewed with Amazon for a Data Analyst role and with US startups like CrunchTime and Mira Advisory. In the end, uncertainty in the US meant leaving the career I'd started there and moving back to India 🇮🇳 to rebuild from scratch. It was a tough restart, and it taught me more than any course.
+- 🗺️ **Cognizant (CTS), Hyderabad, Business Analyst on the Google Maps account (2018–2020).**
+  - Wrote **SQL** and built **Tableau** reports on KPIs across multiple markets
   - Built dashboards in Google's internal **Plx** tool
   - Made charts and reports in **Google Sheets** for Google program managers
-- 📈 **FactSet, Hyderabad, Product Specialist.** I supported product managers with data:
-  - Wrote **SQL** and ran **Python** scripts in **Jupyter** notebooks
+- 📈 **FactSet, Hyderabad, Product Specialist (2020–2022).** I supported product managers with data:
+  - Led a team of 4 and made analysis **30% faster** with T-SQL
+  - Wrote **SQL** (T-SQL, PostgreSQL, Redis) and ran **Python** scripts in **Jupyter** notebooks
   - Built dashboards for VPs in Content & Technology Solutions and presented them in **Power BI**
-  - Worked with **PE/VC**, **supply chain** and **M&A** datasets
-- 🏢 **Adobe, Bangalore, AI Engineer / Forward Deployed Engineer** (official title: Senior Analyst, DIVE Analytics CoE). I work with business teams to build AI and analytics solutions on their real problems.
-- 🤖 **Johns Hopkins University, Agentic AI certification.** Now going deep on:
+  - Strengthened data standards for **PE/VC**, **supply chain** and **M&A** datasets, making data feeds **15% faster**
+- 🏢 **Adobe, Bangalore, AI Engineer / Forward Deployed Engineer** (official title: Senior Analyst, DIVE Analytics CoE), Dec 2022 to now:
+  - Shipped an enterprise AI agent on **Azure AI Foundry** (GPT, Claude, Slack, SharePoint RAG) that people use daily, plus a serverless PowerPoint-generation agent
+  - Built a unified **Azure AI Search** index exposing each source as an isolated **MCP server**
+  - Worked on the orchestration layer of a **multi-agent platform**, routing user queries between domain agents
+  - Built a rubric-based **eval framework** with hard pass/fail gates across 8 agents, using **Langfuse** traces to catch regressions before release
+  - Turned a single Databricks job into a **Lakeflow Jobs DAG** that fans out to 4 parallel per-agent eval tasks
+  - Built full-stack AI apps with **FastAPI** backends and **React** frontends
+  - Led delivery of account-risk models and mentored junior engineers and interns
+- 🤖 **Johns Hopkins University, Certificate in Agentic AI (2026).** Also IBM Generative AI Fundamentals and Data Science Methodology. Now going deep on:
   - Python, **RAG** and RAG architecture design
   - **AI agents**, multi-agent systems and the **ReAct** pattern
   - **Evals** with **promptfoo** and **RAGAS**, **LLM-as-a-judge** and **human-in-the-loop (HITL)** workflows
   - Building with **Claude Code**
 
 ### 🧠 About me
-- I build **RAG systems and LLM agents**, taking them from local prototypes to production-style services on Azure
-- I care about **tracing, evaluation and reliability** as much as the model itself
+- I design and ship **enterprise AI agents end to end**: multi-source RAG, MCP servers, multi-agent orchestration, full-stack apps and CI/CD
+- I care about **evals that gate releases**, tracing and reliability as much as the model itself
 - I work across **Python, LLM APIs, vector databases and cloud AI platforms**
-- 💬 Ask me about: RAG architecture, multi-agent systems, evals and LLM-as-a-judge, DSPy, SQL and dimensional modeling
+- 💬 Ask me about: MCP, RAG architecture, multi-agent systems, evals and LLM-as-a-judge, DSPy, SQL and dimensional modeling
 
 ### 🛠️ Tech stack
 
@@ -74,16 +90,22 @@ ECE             MS Eng. Mgmt             IT Co-op            Google Maps
 <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 <img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure%20AI%20Search-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=for-the-badge&logo=openai&logoColor=white" />
 
 **🧪 Evals & observability**<br/>
 <img src="https://img.shields.io/badge/promptfoo-E5484D?style=for-the-badge" />
 <img src="https://img.shields.io/badge/RAGAS-4B32C3?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Langfuse-000000?style=for-the-badge" />
 <img src="https://img.shields.io/badge/LLM--as--a--Judge-6E40C9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DeepEval-5A2D82?style=for-the-badge" />
 
-**🗄️ Vector DBs**<br/>
+**🗄️ Vector & data stores**<br/>
 <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" />
 <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
 
 **⚙️ Backend & tools**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -95,6 +117,10 @@ ECE             MS Eng. Mgmt             IT Co-op            Google Maps
 <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure%20Functions-0062AD?style=for-the-badge&logo=azurefunctions&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
 
 **📊 Data & BI**<br/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
@@ -104,6 +130,8 @@ ECE             MS Eng. Mgmt             IT Co-op            Google Maps
 <img src="https://img.shields.io/badge/NetSuite-1F4E79?style=for-the-badge&logo=oracle&logoColor=white" />
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
 
 ### 🚀 Featured projects
 
