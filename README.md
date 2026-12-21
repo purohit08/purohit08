@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:6E40C9,100:D97757&height=220&section=header&text=Priyabrata%20Purohit&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Forward%20Deployed%20Engineer%20%C2%B7%20Bangalore&descAlignY=58&descSize=18" alt="Priyabrata Purohit, AI Engineer and Forward Deployed Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:6E40C9,100:D97757&height=220&section=header&text=Priyabrata%20Purohit&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%26%20RAG%20%C2%B7%20Bangalore&descAlignY=58&descSize=18" alt="Priyabrata Purohit, AI Engineer, Agentic AI and RAG" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=6E40C9&center=true&vCenter=true&width=700&lines=I+build+AI+agents+that+ship+to+production+%F0%9F%A4%96;Multi-agent+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+Evals+that+gate+releases;AI+Engineer+%2F+FDE+%40+Adobe+%C2%B7+9%2B+years+in+data+%26+AI" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=6E40C9&center=true&vCenter=true&width=700&lines=I+build+AI+agents+that+ship+to+production+%F0%9F%A4%96;Multi-agent+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+Evals+that+gate+releases;AI+Engineer+%40+Adobe+%C2%B7+9%2B+years+in+data+%26+AI" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ timeline
     2017 : A year in the US : Boston, Houston and Detroit : BI for an EdTech startup
     2018 : Cognizant, Hyderabad : Google Maps account
     2020 : FactSet, Hyderabad : Product Specialist
-    2022 : Adobe, Bangalore : AI Engineer / FDE
+    2022 : Adobe, Bangalore : Senior Analyst, AI engineering
     2026 : Johns Hopkins University : Certificate in Agentic AI
 ```
 
@@ -91,7 +91,7 @@ timeline
   - Wrote **SQL** (T-SQL, PostgreSQL, Redis) and ran **Python** scripts in **Jupyter** notebooks
   - Built dashboards for VPs in Content & Technology Solutions and presented them in **Power BI**
   - Strengthened data standards for **PE/VC**, **supply chain** and **M&A** datasets, making data feeds **15% faster**
-- 🏢 **Adobe, Bangalore, AI Engineer / Forward Deployed Engineer** (official title: Senior Analyst, DIVE Analytics CoE), Dec 2022 to now:
+- 🏢 **Adobe, Bangalore, Senior Analyst, DIVE Analytics CoE**, working as an AI Engineer, Dec 2022 to now:
   - Shipped an enterprise AI agent on **Azure AI Foundry** (GPT, Claude, Slack, SharePoint RAG) that people use daily, plus a serverless PowerPoint-generation agent
   - Built a unified **Azure AI Search** index exposing each source as an isolated **MCP server**
   - Worked on the orchestration layer of a **multi-agent platform**, routing user queries between domain agents
@@ -158,7 +158,7 @@ timeline
 
 <p align="center">
   <a href="https://github.com/purohit08/enterprise-rag-service"><img src="https://github-readme-stats.vercel.app/api/pin/?username=purohit08&repo=enterprise-rag-service&theme=tokyonight&hide_border=true" alt="enterprise-rag-service" /></a>
-  <a href="https://github.com/purohit08/RAG-DSPy-Pipeline"><img src="https://github-readme-stats.vercel.app/api/pin/?username=purohit08&repo=RAG-DSPy-Pipeline&theme=tokyonight&hide_border=true" alt="RAG-DSPy-Pipeline" /></a>
+  <a href="https://github.com/purohit08/Personal-Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=purohit08&repo=Personal-Agent&theme=tokyonight&hide_border=true" alt="Personal-Agent" /></a>
   <a href="https://github.com/purohit08/resume-extractor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=purohit08&repo=resume-extractor&theme=tokyonight&hide_border=true" alt="resume-extractor" /></a>
   <a href="https://github.com/purohit08/claude-scraper"><img src="https://github-readme-stats.vercel.app/api/pin/?username=purohit08&repo=claude-scraper&theme=tokyonight&hide_border=true" alt="claude-scraper" /></a>
 </p>
@@ -169,10 +169,9 @@ timeline
 
 | Project | What it does |
 |---|---|
-| [**Personal-Agent**](https://github.com/purohit08/Personal-Agent) | Personal AI agent project |
+| [**ai-engineer-basic-project**](https://github.com/purohit08/ai-engineer-basic-project) | 16 small modules on LLMs, RAG, MCP, LangGraph and evals, plus a capstone app |
+| [**RAG-DSPy-Pipeline**](https://github.com/purohit08/RAG-DSPy-Pipeline) | RAG with LangChain and DSPy, scored by an LLM judge |
 | [**email-sentiment-analyzer**](https://github.com/purohit08/email-sentiment-analyzer) | Sentiment analysis for emails |
-| [**forecasting**](https://github.com/purohit08/forecasting) | Time-series forecasting experiments |
-| [**statistics-and-AB-testing**](https://github.com/purohit08/statistics-and-AB-testing) | Statistics and A/B testing in Python |
 | [**hackerrank-sql**](https://github.com/purohit08/hackerrank-sql) | My HackerRank SQL solutions, organized by subdomain |
 | [**neetcode-submissions**](https://github.com/purohit08/neetcode-submissions) | My NeetCode.io problem submissions |
 
