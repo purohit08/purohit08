@@ -87,7 +87,7 @@ timeline
   - Built dashboards in Google's internal **Plx** tool
   - Made charts and reports in **Google Sheets** for Google program managers
 - 📈 **FactSet, Hyderabad, Product Specialist (2020–2022).** I supported product managers with data:
-  - Led a team of 4 and made analysis **30% faster** with T-SQL
+  - Mentored a team of 4 and made analysis **30% faster** with T-SQL
   - Wrote **SQL** (T-SQL, PostgreSQL, Redis) and ran **Python** scripts in **Jupyter** notebooks
   - Built dashboards for VPs in Content & Technology Solutions and presented them in **Power BI**
   - Strengthened data standards for **PE/VC**, **supply chain** and **M&A** datasets, making data feeds **15% faster**
