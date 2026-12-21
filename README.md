@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:6E40C9,100:D97757&height=220&section=header&text=Priyabrata%20Purohit&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%26%20RAG%20%C2%B7%20Bangalore&descAlignY=58&descSize=18" alt="Priyabrata Purohit, AI Engineer, Agentic AI and RAG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:6E40C9,100:D97757&height=220&section=header&text=Priyabrata%20Purohit&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20RAG%20%C2%B7%20Bangalore&descAlignY=58&descSize=18" alt="Priyabrata Purohit, AI Engineer, Agentic AI and RAG" />
 </p>
 
 <p align="center">
