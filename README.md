@@ -3,13 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=6E40C9&center=true&vCenter=true&width=700&lines=I+build+AI+agents+that+ship+to+production+%F0%9F%A4%96;Multi-agent+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+Evals+that+gate+releases;AI+Engineer+%2F+FDE+%40+Adobe+%C2%B7+9%2B+years+in+data+%26+AI;Open+to+Applied+AI+%2F+Agentic+AI+roles" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=6E40C9&center=true&vCenter=true&width=700&lines=I+build+AI+agents+that+ship+to+production+%F0%9F%A4%96;Multi-agent+%C2%B7+MCP+%C2%B7+RAG+%C2%B7+Evals+that+gate+releases;AI+Engineer+%2F+FDE+%40+Adobe+%C2%B7+9%2B+years+in+data+%26+AI" alt="Typing intro" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=purohit08&label=Profile%20views&color=6E40C9&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/purohit08?label=Followers&style=for-the-badge&color=0e75b6" alt="Followers" />
-  <img src="https://img.shields.io/badge/Open%20to-Applied%20AI%20%7C%20Agentic%20AI-2EA44F?style=for-the-badge" alt="Open to Applied AI and Agentic AI roles" />
 </p>
 
 > Hey, I'm **Priyabrata Purohit** 👋 I was born in Bangalore, and that's where I'm based today.
@@ -18,7 +17,6 @@
 - 🏢 **AI Engineer / Forward Deployed Engineer @ Adobe** (DIVE Analytics CoE), on the Agentic & Applied AI team
 - ⏳ **9+ years** across Adobe, FactSet and Cognizant, including **4 years building production AI**
 - ❤️ I love building agents: tools, memory, planning and evals (promptfoo, RAGAS)
-- 📫 Looking for **Applied AI Engineer** and **Agentic AI** roles
 
 ---
 
