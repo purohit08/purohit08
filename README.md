@@ -14,7 +14,7 @@
 > Hey, I'm **Priyabrata Purohit** 👋 I was born in Bangalore, and that's where I'm based today.
 > I design and ship **enterprise AI agents end to end**: multi-agent orchestration, MCP servers, multi-source RAG, and the evals that decide whether they go live.
 
-- 🏢 **AI Engineer / Forward Deployed Engineer @ Adobe** (DIVE Analytics CoE), on the Agentic & Applied AI team
+- 🏢 **Senior Analyst, DIVE Analytics CoE @ Adobe**, working as an **AI Engineer** on the Agentic & Applied AI team
 - ⏳ **9+ years** across Adobe, FactSet and Cognizant, including **4 years building production AI**
 - ❤️ I love building agents: tools, memory, planning and evals (promptfoo, RAGAS)
 
