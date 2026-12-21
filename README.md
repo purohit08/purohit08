@@ -63,7 +63,8 @@ timeline
     2017 : A year in the US : Boston, Houston and Detroit : BI for an EdTech startup
     2018 : Cognizant, Hyderabad : Google Maps account
     2020 : FactSet, Hyderabad : Product Specialist
-    2022 : Adobe, Bangalore : Senior Analyst, AI engineering
+    2022 : Adobe, Bangalore : Data Consultant
+    2025 : Adobe, Bangalore : Senior Analyst, AI engineering
     2026 : Johns Hopkins University : Certificate in Agentic AI
 ```
 
@@ -91,7 +92,7 @@ timeline
   - Wrote **SQL** (T-SQL, PostgreSQL, Redis) and ran **Python** scripts in **Jupyter** notebooks
   - Built dashboards for VPs in Content & Technology Solutions and presented them in **Power BI**
   - Strengthened data standards for **PE/VC**, **supply chain** and **M&A** datasets, making data feeds **15% faster**
-- 🏢 **Adobe, Bangalore, Senior Analyst, DIVE Analytics CoE**, working as an AI Engineer, Dec 2022 to now:
+- 🏢 **Adobe, Bangalore, Senior Analyst, DIVE Analytics CoE**, working as an AI Engineer, Feb 2025 to now (Data Consultant, Dec 2022 to Jan 2025):
   - Shipped an enterprise AI agent on **Azure AI Foundry** (GPT, Claude, Slack, SharePoint RAG) that people use daily, plus a serverless PowerPoint-generation agent
   - Built a unified **Azure AI Search** index exposing each source as an isolated **MCP server**
   - Worked on the orchestration layer of a **multi-agent platform**, routing user queries between domain agents
