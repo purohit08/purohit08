@@ -175,7 +175,6 @@ timeline
 | [**statistics-and-AB-testing**](https://github.com/purohit08/statistics-and-AB-testing) | Statistics and A/B testing in Python |
 | [**hackerrank-sql**](https://github.com/purohit08/hackerrank-sql) | My HackerRank SQL solutions, organized by subdomain |
 | [**neetcode-submissions**](https://github.com/purohit08/neetcode-submissions) | My NeetCode.io problem submissions |
-| [**certifications-and-awards**](https://github.com/purohit08/certifications-and-awards) | Certificates and awards from the last 10 years |
 
 </details>
 
